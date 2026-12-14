@@ -23,15 +23,15 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     inkscape:zoom="1.3329281"
-     inkscape:cx="930.65788"
-     inkscape:cy="502.65279"
-     inkscape:window-width="3438"
-     inkscape:window-height="1345"
-     inkscape:window-x="20"
-     inkscape:window-y="20"
-     inkscape:window-maximized="0"
-     inkscape:current-layer="g1"
+     inkscape:zoom="0.66646405"
+     inkscape:cx="663.95179"
+     inkscape:cy="469.64274"
+     inkscape:window-width="2560"
+     inkscape:window-height="1347"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
      showguides="true" />
   <defs
      id="defs1" />
@@ -39,6 +39,14 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1">
+    <rect
+       style="fill:#ffffff;stroke-width:0.264583;fill-opacity:1"
+       id="rect2"
+       width="358.48706"
+       height="227.8755"
+       x="9.9248915"
+       y="5.6915584"
+       transform="translate(0,4.2333336)" />
     <g
        id="g11"
        transform="matrix(2.3736932,0,0,2.3736149,-25.365009,-83.184767)"
@@ -380,10 +388,10 @@
        transform="matrix(2.3736932,0,0,2.3736149,18.834402,-166.97015)"><tspan
          x="86.594681"
          y="110.01743"
-         id="tspan1">Mouse Interaction </tspan><tspan
+         id="tspan25">Mouse Interaction </tspan><tspan
          x="86.594681"
          y="115.3091"
-         id="tspan2">Zones</tspan></text>
+         id="tspan26">Zones</tspan></text>
     <rect
        style="fill:#d993d1;fill-opacity:1;stroke:none;stroke-width:0.980521;stroke-opacity:1"
        id="rect3-4-6-9-0"
@@ -400,10 +408,10 @@
        transform="matrix(2.3736932,0,0,2.3736149,-130.89463,-83.348572)"><tspan
          x="83.28215"
          y="89.89518"
-         id="tspan3">Fill Arc that changes its end arc angle to match </tspan><tspan
+         id="tspan27">Fill Arc that changes its end arc angle to match </tspan><tspan
          x="83.28215"
          y="92.541012"
-         id="tspan4">the value mapped to 240° -&gt; 300° clockwise. </tspan></text>
+         id="tspan28">the value mapped to 240° -&gt; 300° clockwise. </tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:'Adwaita Sans';-inkscape-font-specification:'Adwaita Sans';writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:35.3063;display:inline;fill:#000000;fill-opacity:0.791343;stroke:none;stroke-width:0.413085;stroke-opacity:1"
@@ -413,7 +421,7 @@
        transform="matrix(2.3736932,0,0,2.3736149,-143.57278,-165.42667)"><tspan
          x="86.594681"
          y="110.01743"
-         id="tspan5">Dial Design</tspan></text>
+         id="tspan29">Dial Design</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93889px;font-family:'Adwaita Sans';-inkscape-font-specification:'Adwaita Sans';writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:39.85;display:inline;fill:#000000;fill-opacity:0.791343;stroke:none;stroke-width:0.413085;stroke-opacity:1"
@@ -423,7 +431,7 @@
        transform="matrix(2.3736932,0,0,2.3736149,-121.94479,-213.43341)"><tspan
          x="86.594681"
          y="110.01743"
-         id="tspan6">Egui Dial Proposal</tspan></text>
+         id="tspan30">Egui Dial Proposal</tspan></text>
     <g
        id="g12"
        transform="matrix(2.4513008,0,0,2.4513008,-26.810773,-83.220451)">
@@ -600,7 +608,7 @@
          transform="matrix(3.1277379,0,0,3.1276346,-180.13141,-133.24745)"><tspan
            x="83.28215"
            y="89.89518"
-           id="tspan7">Base Arc for the dial.</tspan></text>
+           id="tspan31">Base Arc for the dial.</tspan></text>
       <path
          style="fill:none;fill-opacity:0.449499;stroke:#cacaca;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
          d="M 80.828131,150.01565 H 164.6908"
@@ -625,10 +633,10 @@
          transform="matrix(3.1277379,0,0,3.1276346,317.28801,-142.89771)"><tspan
            x="83.28215"
            y="89.89518"
-           id="tspan8">Drag: Handle follows mouse angle </tspan><tspan
+           id="tspan35">Drag: Handle follows mouse angle </tspan><tspan
            x="83.28215"
            y="92.541012"
-           id="tspan9">from center.</tspan></text>
+           id="tspan36">from center.</tspan></text>
       <path
          style="fill:none;fill-opacity:0.449499;stroke:#cacaca;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
          d="m 577.70753,148.93866 h 71.2197"
@@ -653,10 +661,10 @@
          transform="matrix(3.1277379,0,0,3.1276346,53.044522,-120.85519)"><tspan
            x="84.063828"
            y="100.09254"
-           id="tspan10">Click Release: Sets handle to location </tspan><tspan
+           id="tspan37">Click Release: Sets handle to location </tspan><tspan
            x="84.063828"
            y="102.73837"
-           id="tspan11">at nearest angle to mouse.</tspan></text>
+           id="tspan38">at nearest angle to mouse.</tspan></text>
       <path
          style="fill:none;fill-opacity:0.449499;stroke:#cacaca;stroke-width:0.520669;stroke-dasharray:none;stroke-opacity:1"
          d="M 315.79731,202.55316 H 422.97977"
@@ -685,10 +693,10 @@
          transform="matrix(3.1277379,0,0,3.1276346,-179.73401,-90.569635)"><tspan
            x="83.28215"
            y="89.89518"
-           id="tspan12">Center circle covers arcs and give the </tspan><tspan
+           id="tspan39">Center circle covers arcs and give the </tspan><tspan
            x="83.28215"
            y="92.541012"
-           id="tspan13">illusion of a curved slider.</tspan></text>
+           id="tspan40">illusion of a curved slider.</tspan></text>
       <path
          style="fill:none;fill-opacity:0.449499;stroke:#cacaca;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
          d="M 80.087898,200.36599 H 150.2073"
@@ -713,10 +721,10 @@
          transform="matrix(3.1277379,0,0,3.1276346,45.375986,-114.8287)"><tspan
            x="86.594681"
            y="110.01743"
-           id="tspan14">Drag: Left to Right and Bottom to Top </tspan><tspan
+           id="tspan41">Drag: Left to Right and Bottom to Top </tspan><tspan
            x="86.594681"
            y="112.66327"
-           id="tspan15">to increase value and vice versa.</tspan></text>
+           id="tspan42">to increase value and vice versa.</tspan></text>
       <path
          style="fill:none;fill-opacity:0.449499;stroke:#cacaca;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
          d="m 315.79732,239.18672 h 91.53481"
@@ -749,10 +757,10 @@
          transform="matrix(3.1277379,0,0,3.1276346,-179.73401,-68.064281)"><tspan
            x="83.28215"
            y="89.89518"
-           id="tspan16">Start and end circles that will have static </tspan><tspan
+           id="tspan43">Start and end circles that will have static </tspan><tspan
            x="83.28215"
            y="92.541012"
-           id="tspan17">colors since the handle will cover them.</tspan></text>
+           id="tspan44">colors since the handle will cover them.</tspan></text>
       <path
          style="fill:none;fill-opacity:0.449499;stroke:#cacaca;stroke-width:0.500001;stroke-dasharray:none;stroke-opacity:1"
          d="M 80.770915,223.25353 H 191.12129"
@@ -777,13 +785,13 @@
          transform="matrix(2.3736932,0,0,2.3736149,-138.08357,-76.156416)"><tspan
            x="86.594681"
            y="110.01743"
-           id="tspan18">Handle is a circle or rounded rectangle with stroke. </tspan><tspan
+           id="tspan45">Handle is a circle or rounded rectangle with stroke. </tspan><tspan
            x="86.594681"
            y="112.66327"
-           id="tspan19">Moves along the end corner of an arc at the same angle </tspan><tspan
+           id="tspan46">Moves along the end corner of an arc at the same angle </tspan><tspan
            x="86.594681"
            y="115.3091"
-           id="tspan20">as fill and the radius halfway between center and fill.   </tspan></text>
+           id="tspan47">as fill and the radius halfway between center and fill.   </tspan></text>
       <path
          style="fill:none;fill-opacity:0.449499;stroke:#cacaca;stroke-width:0.444278;stroke-dasharray:none;stroke-opacity:1"
          d="M 67.672029,198.56842 H 179.50461"
@@ -798,16 +806,16 @@
        transform="matrix(2.4513007,0,0,2.4513007,-27.606272,-44.720628)"><tspan
          x="39.050034"
          y="83.383591"
-         id="tspan22"><tspan
+         id="tspan49"><tspan
            style="fill:#000000;fill-opacity:1;stroke:none"
-           id="tspan21">† If trailing color is disabled, Fill Arc would be disabled and </tspan></tspan><tspan
+           id="tspan48">† If trailing color is disabled, Fill Arc would be disabled and </tspan></tspan><tspan
          x="39.050034"
          y="85.294932"
-         id="tspan32"><tspan
+         id="tspan52"><tspan
            style="fill:#000000;fill-opacity:1;stroke:none"
-           id="tspan23">Start Circle would have the </tspan><tspan
+           id="tspan50">Start Circle would have the </tspan><tspan
            style="fill:#000000;fill-opacity:1;stroke:none"
-           id="tspan24">same color as the End Circle. </tspan></tspan></text>
+           id="tspan51">same color as the End Circle. </tspan></tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:1.52907px;font-family:'Adwaita Sans';-inkscape-font-specification:'Adwaita Sans';writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:40.0915;display:inline;fill:#b6b6b6;fill-opacity:0.73771;stroke:#cacaca;stroke-width:0.154799;stroke-dasharray:none;stroke-opacity:1"
@@ -817,8 +825,8 @@
        transform="matrix(2.4513007,0,0,2.4513007,-28.138876,2.5039886)"><tspan
          x="39.050034"
          y="83.383591"
-         id="tspan34"><tspan
+         id="tspan54"><tspan
            style="fill:#000000;fill-opacity:1;stroke:none"
-           id="tspan33">† Arc is purely illustrative </tspan></tspan></text>
+           id="tspan53">† Arc is purely illustrative </tspan></tspan></text>
   </g>
 </svg>
